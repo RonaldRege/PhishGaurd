@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PhishGuard</title>
+<style>
+  body{font:14px system-ui,sans-serif;width:280px;margin:0;padding:14px;color:#0f172a}
+  h1{font-size:17px;margin:0 0 10px} input{width:100%;box-sizing:border-box;margin:4px 0;padding:7px}
+  button{padding:7px 12px;margin-top:6px;margin-right:6px;cursor:pointer}
+  .stat{background:#f1f5f9;border-radius:8px;padding:8px 10px;margin:6px 0}
+  .err{color:#b91c1c;min-height:18px} .hint{color:#475569;font-size:12px}
+  [hidden]{display:none}
+</style></head>
+<body>
+  <h1>🛡 PhishGuard</h1>
+  <div id="auth">
+    <input id="user" placeholder="Username" autocomplete="username">
+    <input id="pass" type="password" placeholder="Password (8+ characters)" autocomplete="current-password">
+    <button id="login">Log in</button><button id="register">Register</button>
+    <div class="err" id="err"></div>
+    <p class="hint">Optional: log in to track your scans. Scanning works without an account.</p>
+  </div>
+  <div id="account" hidden>
+    <div id="welcome"></div>
+    <div class="stat">Your scans: <b id="mine">0</b></div>
+    <div class="stat">All users' scans: <b id="total">0</b></div>
+    <button id="logout">Log out</button>
+  </div>
+  <p class="hint">Highlight text on any page, right-click, then choose <b>PhishGuard: scan selected text</b>.</p>
+  <script src="popup.js" type="module"></script>
+</body></html>

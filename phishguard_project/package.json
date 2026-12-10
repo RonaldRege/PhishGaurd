@@ -1,0 +1,12 @@
+{
+  "name": "phishguard",
+  "version": "1.0.0",
+  "description": "Chrome extension that scans highlighted text for phishing using Llama 3.1",
+  "type": "module",
+  "scripts": {
+    "server": "node server/server.js",
+    "eval": "node evaluation/evaluate.js --data evaluation/sample_dataset.csv",
+    "eval:mock": "node evaluation/evaluate.js --data evaluation/sample_dataset.csv --mock",
+    "test": "node server/server.test.js"
+  }
+}
