@@ -1,0 +1,5 @@
+test_set,description,n,TP,FP,TN,FN,accuracy_%,precision_%,recall_%,F1_%,false_positive_rate_%,false_negative_rate_%
+Kaggle sample,"50 labeled messages (24 phishing, 26 legitimate)",50,23,6,20,1,86.0,79.3,95.8,86.8,23.1,4.2
+Hook Security,"20 phishing examples (all phishing, so errors are FN)",20,19,0,0,1,95.0,,95.0,,,5.0
+Personal emails,"20 legitimate emails (all legitimate, so errors are FP)",20,0,1,19,0,95.0,,,,5.0,
+Hook + personal combined,40 messages,40,19,1,19,1,95.0,95.0,95.0,95.0,5.0,5.0
